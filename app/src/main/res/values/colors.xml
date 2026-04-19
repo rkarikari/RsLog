@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background colors -->
+    <color name="bg_base">#FF0B1120</color>
+    <color name="bg_surface">#FF111827</color>
+    <color name="bg_elevated">#FF1A2235</color>
+    <color name="bg_card">#FF1E2D45</color>
+    <color name="bg_input">#FF0F1929</color>
+
+    <!-- Text -->
+    <color name="text_bright">#FFF1F5F9</color>
+    <color name="text_primary">#FFE2E8F0</color>
+    <color name="text_secondary">#FF94A3B8</color>
+    <color name="text_muted">#FF64748B</color>
+
+    <!-- Accent -->
+    <color name="primary">#FF3B82F6</color>
+    <color name="accent_cyan">#FF06B6D4</color>
+    <color name="lotw_purple">#FF8B5CF6</color>
+    <color name="success">#FF10B981</color>
+    <color name="warning">#FFF59E0B</color>
+    <color name="danger">#FFEF4444</color>
+
+    <!-- Borders -->
+    <color name="border">#FF2A3A54</color>
+    <color name="border_subtle">#FF1F2F47</color>
+</resources>

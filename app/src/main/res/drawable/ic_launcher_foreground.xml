@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Antenna mast -->
+    <path
+        android:pathData="M54,20 L54,60"
+        android:strokeColor="#3B82F6"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"/>
+
+    <!-- Upper arms -->
+    <path
+        android:pathData="M34,30 L54,40 L74,30"
+        android:strokeColor="#06B6D4"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Lower arms -->
+    <path
+        android:pathData="M40,45 L54,53 L68,45"
+        android:strokeColor="#3B82F6"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Radio waves left -->
+    <path
+        android:pathData="M40,25 Q30,18 30,10"
+        android:strokeColor="#8B5CF6"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Radio waves right -->
+    <path
+        android:pathData="M68,25 Q78,18 78,10"
+        android:strokeColor="#8B5CF6"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Ground base -->
+    <path
+        android:pathData="M42,60 L66,60"
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"/>
+
+    <!-- Log lines -->
+    <path android:pathData="M28,72 L80,72"
+        android:strokeColor="#3B82F6" android:strokeWidth="2.5" android:strokeLineCap="round"/>
+    <path android:pathData="M28,82 L65,82"
+        android:strokeColor="#94A3B8" android:strokeWidth="2" android:strokeLineCap="round"/>
+    <path android:pathData="M28,91 L72,91"
+        android:strokeColor="#94A3B8" android:strokeWidth="2" android:strokeLineCap="round"/>
+
+    <!-- Live dot -->
+    <path android:pathData="M74,82 A4,4 0 1,1 74.001,82" android:fillColor="#10B981"/>
+</vector>

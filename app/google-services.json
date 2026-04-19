@@ -1,0 +1,39 @@
+{
+  "_comment": "Replace this file with your real google-services.json downloaded from Firebase Console.",
+  "_instructions": [
+    "1. Go to https://console.firebase.google.com",
+    "2. Create / open your project",
+    "3. Add Android app with package: com.radiosport.hamlog",
+    "4. Download google-services.json",
+    "5. Replace this file with the downloaded one",
+    "6. Enable Firestore Database in your Firebase Console",
+    "7. Rebuild the app"
+  ],
+  "project_info": {
+    "project_number": "000000000000",
+    "project_id": "your-project-id",
+    "storage_bucket": "your-project-id.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:000000000000:android:0000000000000000",
+        "android_client_info": {
+          "package_name": "com.radiosport.hamlog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "YOUR_API_KEY_HERE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
